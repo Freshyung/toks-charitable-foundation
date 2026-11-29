@@ -15,9 +15,9 @@ import {
 const ACCEPTED_ITEMS = [
   {
     number: '01',
-    name: 'Fairly Used Babies & Kids Clothes',
-    tag: 'Newborn – Size 16',
-    detail: 'Clean, gently worn everyday outfits, outerwear, and essentials for infants through teens.',
+    name: 'New / Used as New Babies & Kids Clothes',
+    tag: 'Newborn – All Youth Sizes',
+    detail: 'Clean, new or gently worn everyday outfits, outerwear, and essentials for infants through teens.',
   },
   {
     number: '02',
@@ -382,19 +382,13 @@ export default function App() {
           className="border-b border-[#E7E2DA] bg-[#F5F1EB]/60 py-16 sm:py-24"
         >
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
-            <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
-              <div>
-                <p className="text-xs uppercase tracking-[0.2em] text-[#4A6B82] font-semibold">
-                  02 / Contributions
-                </p>
-                <h2 className="font-serif-editorial text-3xl sm:text-4xl lg:text-[42px] font-semibold text-[#1E293B] mt-2">
-                  What We Accept
-                </h2>
-              </div>
-              <p className="text-sm sm:text-base text-[#475569] max-w-md">
-                Your generosity helps us continue our mission. All physical donations are picked up
-                directly by our team after a quick phone call.
+            <div className="mb-10 sm:mb-12">
+              <p className="text-xs uppercase tracking-[0.2em] text-[#4A6B82] font-semibold">
+                02 / Contributions
               </p>
+              <h2 className="font-serif-editorial text-3xl sm:text-4xl lg:text-[42px] font-semibold text-[#1E293B] mt-2">
+                What We Accept
+              </h2>
             </div>
 
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -417,6 +411,16 @@ export default function App() {
                   </div>
                 </div>
               ))}
+            </div>
+
+            {/* Moved & Reordered Closing Note Below Card 06 */}
+            <div className="mt-10 pt-8 border-t border-[#E2DDD5] max-w-3xl space-y-2">
+              <p className="text-base font-medium text-[#1E293B] leading-relaxed">
+                All physical donations are picked up directly by our team after a quick phone call.
+              </p>
+              <p className="text-sm sm:text-base text-[#475569] leading-relaxed">
+                Your generosity helps us to continue our mission.
+              </p>
             </div>
           </div>
         </section>
