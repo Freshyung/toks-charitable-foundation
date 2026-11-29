@@ -112,16 +112,16 @@ export default function App() {
 
       {/* Responsive Header */}
       <header className="sticky top-0 z-40 border-b border-[#E7E2DA] bg-[#FAF8F5]/95 backdrop-blur-md">
-        <div className="max-w-6xl mx-auto px-5 sm:px-8 h-18 flex items-center justify-between">
-          <a href="#" className="flex items-center gap-3 group">
-            <div className="w-9 h-9 rounded-full bg-[#EBF2F7] border border-[#CBDCEB] flex items-center justify-center text-[#3B5B75] font-serif-editorial font-bold text-lg">
+        <div className="max-w-6xl mx-auto px-5 sm:px-8 py-3.5 sm:py-4 flex items-center justify-between">
+          <a href="#" className="flex items-center gap-3.5 group">
+            <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-[#EBF2F7] border border-[#CBDCEB] flex items-center justify-center text-[#3B5B75] font-serif-editorial font-bold text-2xl sm:text-3xl shrink-0">
               T
             </div>
             <div className="flex flex-col">
-              <span className="font-serif-editorial text-2xl font-bold tracking-tight leading-none text-[#1E293B]">
+              <span className="font-serif-editorial text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight leading-none text-[#1E293B]">
                 TOKS
               </span>
-              <span className="text-[10px] tracking-[0.22em] uppercase text-[#64748B] mt-0.5">
+              <span className="font-serif-editorial text-lg sm:text-xl lg:text-2xl font-bold tracking-normal text-[#1E293B] mt-0.5 leading-tight">
                 Charitable Foundation
               </span>
             </div>
