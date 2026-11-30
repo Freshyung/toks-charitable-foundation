@@ -212,8 +212,8 @@ export default function App() {
             <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
               {/* Left Column: Core Statement */}
               <div className="lg:col-span-7 space-y-6">
-                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FDF6F7] border border-[#F2D5DA] text-xs font-semibold uppercase tracking-[0.16em] text-[#9D5C63]">
-                  Non-Profit Christian Ministry
+                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FDF6F7] border border-[#F2D5DA] text-xs font-semibold uppercase tracking-[0.14em] text-[#9D5C63]">
+                  501(c)(3) Non-Profit Christian Ministry
                 </div>
 
                 <h1 className="font-serif-editorial text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight text-[#1E293B] leading-[1.08]">
@@ -382,13 +382,27 @@ export default function App() {
           className="border-b border-[#E7E2DA] bg-[#F5F1EB]/60 py-16 sm:py-24"
         >
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
-            <div className="mb-10 sm:mb-12">
-              <p className="text-xs uppercase tracking-[0.2em] text-[#4A6B82] font-semibold">
-                02 / Contributions
-              </p>
-              <h2 className="font-serif-editorial text-3xl sm:text-4xl lg:text-[42px] font-semibold text-[#1E293B] mt-2">
-                What We Accept
-              </h2>
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+              <div>
+                <p className="text-xs uppercase tracking-[0.2em] text-[#4A6B82] font-semibold">
+                  02 / Contributions
+                </p>
+                <h2 className="font-serif-editorial text-3xl sm:text-4xl lg:text-[42px] font-semibold text-[#1E293B] mt-2">
+                  What We Accept
+                </h2>
+                <p className="mt-2 text-sm sm:text-base text-[#475569]">
+                  The items and support we currently receive are listed below:
+                </p>
+              </div>
+
+              <div className="max-w-md space-y-1.5">
+                <p className="text-sm sm:text-base font-medium text-[#1E293B] leading-relaxed">
+                  All physical donations are picked up directly by our team after a quick phone call.
+                </p>
+                <p className="text-sm text-[#475569] leading-relaxed">
+                  Your generosity helps us to continue our mission.
+                </p>
+              </div>
             </div>
 
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -411,16 +425,6 @@ export default function App() {
                   </div>
                 </div>
               ))}
-            </div>
-
-            {/* Moved & Reordered Closing Note Below Card 06 */}
-            <div className="mt-10 pt-8 border-t border-[#E2DDD5] max-w-3xl space-y-2">
-              <p className="text-base font-medium text-[#1E293B] leading-relaxed">
-                All physical donations are picked up directly by our team after a quick phone call.
-              </p>
-              <p className="text-sm sm:text-base text-[#475569] leading-relaxed">
-                Your generosity helps us to continue our mission.
-              </p>
             </div>
           </div>
         </section>
@@ -627,6 +631,9 @@ export default function App() {
             <p className="text-xs sm:text-sm text-[#64748B] mt-1">
               A Ministry. A Mission. A Difference. — Dedicated to serving individuals and
               communities all over Africa.
+            </p>
+            <p className="text-xs text-[#64748B] mt-1.5">
+              Toks Charitable Foundation is a registered 501(c)(3) non-profit organization.
             </p>
           </div>
 
