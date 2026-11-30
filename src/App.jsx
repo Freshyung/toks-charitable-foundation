@@ -324,7 +324,7 @@ export default function App() {
             <div className="grid lg:grid-cols-12 gap-10 lg:gap-14 items-start">
               <div className="lg:col-span-5 space-y-4">
                 <p className="text-xs uppercase tracking-[0.2em] text-[#4A6B82] font-semibold">
-                  01 / Our Purpose
+                  A / Our Purpose
                 </p>
                 <h2 className="font-serif-editorial text-3xl sm:text-4xl lg:text-[42px] font-semibold text-[#1E293B] leading-tight">
                   Serving Communities Across Africa Through Christ
@@ -385,7 +385,7 @@ export default function App() {
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
               <div>
                 <p className="text-xs uppercase tracking-[0.2em] text-[#4A6B82] font-semibold">
-                  02 / Contributions
+                  B / Contributions
                 </p>
                 <h2 className="font-serif-editorial text-3xl sm:text-4xl lg:text-[42px] font-semibold text-[#1E293B] mt-2">
                   What We Accept
@@ -399,8 +399,8 @@ export default function App() {
                 <p className="text-sm sm:text-base font-medium text-[#1E293B] leading-relaxed">
                   All physical donations are picked up directly by our team after a quick phone call.
                 </p>
-                <p className="text-sm text-[#475569] leading-relaxed">
-                  Your generosity helps us to continue our mission.
+                <p className="text-sm text-[#475569] italic leading-relaxed">
+                  &ldquo;Your generosity means a lot to us and helps us to continue our mission.&rdquo;
                 </p>
               </div>
             </div>
@@ -437,7 +437,7 @@ export default function App() {
               <div className="lg:col-span-6 space-y-6">
                 <div>
                   <p className="text-xs uppercase tracking-[0.2em] text-[#9D5C63] font-semibold">
-                    03 / Partner With Us
+                    C / Partner With Us
                   </p>
                   <h2 className="font-serif-editorial text-3xl sm:text-4xl lg:text-[42px] font-semibold text-[#1E293B] mt-2">
                     To Donate or Support
