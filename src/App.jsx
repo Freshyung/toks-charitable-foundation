@@ -255,22 +255,6 @@ export default function App() {
                   compassion, and action, we strive to bring hope, support, and opportunity to those
                   in need.
                 </p>
-
-                <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
-                  <a
-                    href="#donate"
-                    className="px-7 py-3.5 rounded-full bg-[#1E3446] text-[#FAF7F2] text-sm font-medium hover:bg-[#2A475E] transition-colors text-center"
-                  >
-                    Give via Zelle
-                  </a>
-                  <a
-                    href={phoneHref}
-                    className="px-7 py-3.5 rounded-full border border-[#CFC7BA] bg-white text-[#182635] text-sm font-medium hover:border-[#1E3446] transition-colors inline-flex items-center justify-center gap-2"
-                  >
-                    <Phone className="w-4 h-4 text-[#9D5C63]" />
-                    Call for Pickup: {phoneDisplay}
-                  </a>
-                </div>
               </div>
 
               {/* Right Column: Archival Giving Card */}
