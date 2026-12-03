@@ -95,7 +95,6 @@ function BrandEmblem({ className = 'w-11 h-11' }) {
     </svg>
   );
 }
-
 export default function App() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [copiedZelle, setCopiedZelle] = useState(false);
