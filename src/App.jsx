@@ -106,6 +106,7 @@ export default function App() {
   const [notes, setNotes] = useState('');
 
   const zelleEmail = 'tokscharitablefoundation@gmail.com';
+  const contactEmail = 'info@tokscharitablefoundation.org';
   const phoneDisplay = '312 709 8381';
   const phoneHref = 'tel:+13127098381';
 
@@ -125,7 +126,7 @@ export default function App() {
         `Support Type: ${donationType}\n\n` +
         `Details:\n${notes || 'I would like to coordinate a donation.'}\n`
     );
-    window.location.href = `mailto:${zelleEmail}?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:${contactEmail}?subject=${subject}&body=${body}`;
   };
 
   return (
@@ -584,7 +585,7 @@ export default function App() {
                 </h3>
                 <p className="mt-2 text-sm text-[#64748B] leading-relaxed">
                   Prefer to message us first? Fill out your details below to open a pre-addressed
-                  email directly to <span className="text-[#182635] font-medium">{zelleEmail}</span>.
+                  email directly to <span className="text-[#182635] font-medium">{contactEmail}</span>.
                 </p>
 
                 <form onSubmit={handleInquirySubmit} className="mt-6 space-y-4">
@@ -688,10 +689,10 @@ export default function App() {
               {phoneDisplay}
             </a>
             <a
-              href={`mailto:${zelleEmail}`}
+              href={`mailto:${contactEmail}`}
               className="text-[#475569] hover:text-[#182635] transition-colors"
             >
-              {zelleEmail}
+              {contactEmail}
             </a>
           </div>
         </div>
