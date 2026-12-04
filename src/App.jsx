@@ -233,98 +233,25 @@ export default function App() {
       <main className="flex-1">
         {/* Editorial Hero */}
         <section className="border-b border-[#E3DDD3] bg-[#FAF7F2]">
-          <div className="max-w-6xl mx-auto px-5 sm:px-8 py-14 sm:py-20 lg:py-24">
-            <div className="grid lg:grid-cols-12 gap-12 lg:gap-14 items-center">
-              {/* Left Column */}
-              <div className="lg:col-span-7 space-y-6">
-                <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[#F3ECE4] border border-[#DFD4C7] text-[11px] sm:text-xs font-semibold uppercase tracking-[0.14em] text-[#7D4449]">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#9D5C63]" />
-                  501(c)(3) Non-Profit Christian Ministry
-                </div>
-
-                <h1 className="font-serif-editorial text-4xl sm:text-5xl lg:text-[62px] font-semibold tracking-tight text-[#182635] leading-[1.06]">
-                  A Ministry. A Mission.{' '}
-                  <span className="italic font-normal text-[#9D5C63] block sm:inline">
-                    A Difference.
-                  </span>
-                </h1>
-
-                <p className="text-base sm:text-lg text-[#475569] leading-relaxed max-w-2xl">
-                  Toks Charitable Foundation is a non-profit, Christian organization and ministry
-                  dedicated to serving individuals and communities all over Africa. Through faith,
-                  compassion, and action, we strive to bring hope, support, and opportunity to those
-                  in need.
-                </p>
-              </div>
-
-              {/* Right Column: Archival Giving Card */}
-              <div className="lg:col-span-5">
-                <div className="rounded-2xl bg-white border border-[#E3DDD3] p-6 sm:p-8 space-y-6">
-                  <div className="flex items-start justify-between border-b border-[#EFECE6] pb-4">
-                    <div>
-                      <p className="text-[11px] uppercase tracking-[0.2em] text-[#4A6B82] font-semibold">
-                        Direct Support
-                      </p>
-                      <h2 className="font-serif-editorial text-2xl font-semibold text-[#182635] mt-1">
-                        Two Ways to Partner
-                      </h2>
-                    </div>
-                    <HeartHandshake className="w-6 h-6 text-[#9D5C63] mt-1" />
-                  </div>
-
-                  {/* Zelle Strip */}
-                  <div className="p-4 rounded-xl bg-[#F4F7F9] border border-[#D8E2EA] space-y-2">
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#2B485E]">
-                        01 · Financial Gift (Zelle)
-                      </span>
-                      <button
-                        type="button"
-                        onClick={() => handleCopy(zelleEmail, setCopiedZelle)}
-                        className="inline-flex items-center gap-1 text-xs font-medium px-2.5 py-1 rounded-full bg-white border border-[#CBD5E1] text-[#182635] hover:border-[#1E3446] transition-colors cursor-pointer"
-                      >
-                        {copiedZelle ? (
-                          <>
-                            <Check className="w-3.5 h-3.5 text-emerald-700" />
-                            Copied
-                          </>
-                        ) : (
-                          <>
-                            <Copy className="w-3.5 h-3.5" />
-                            Copy
-                          </>
-                        )}
-                      </button>
-                    </div>
-                    <p className="text-sm font-medium text-[#182635] break-all">{zelleEmail}</p>
-                  </div>
-
-                  {/* Pickup Strip */}
-                  <div className="p-4 rounded-xl bg-[#FAF2F2] border border-[#EED7DA] space-y-2">
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#8E4A50]">
-                        02 · Item Donation Pickup
-                      </span>
-                      <a
-                        href={phoneHref}
-                        className="inline-flex items-center gap-1 text-xs font-medium px-3 py-1 rounded-full bg-[#9D5C63] text-white hover:bg-[#874B52] transition-colors"
-                      >
-                        Call Now
-                      </a>
-                    </div>
-                    <p className="text-sm text-[#334155] leading-relaxed">
-                      Call <span className="font-semibold text-[#182635]">{phoneDisplay}</span> to
-                      arrange pickup for clothes, shoes, diapers, hygiene items, or toys.
-                    </p>
-                  </div>
-
-                  <p className="text-xs text-center text-[#64748B] italic pt-1 leading-relaxed">
-                    “Every donation makes a difference. Thank you for partnering with us to bring
-                    hope and change lives!”
-                  </p>
-                </div>
-              </div>
+          <div className="max-w-4xl mx-auto px-5 sm:px-8 py-16 sm:py-24 lg:py-28 text-center space-y-6">
+            <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[#F3ECE4] border border-[#DFD4C7] text-[11px] sm:text-xs font-semibold uppercase tracking-[0.14em] text-[#7D4449]">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#9D5C63]" />
+              501(c)(3) Non-Profit Christian Ministry
             </div>
+
+            <h1 className="font-serif-editorial text-4xl sm:text-5xl lg:text-[64px] font-semibold tracking-tight text-[#182635] leading-[1.08]">
+              A Ministry. A Mission.{' '}
+              <span className="italic font-normal text-[#9D5C63] block sm:inline">
+                A Difference.
+              </span>
+            </h1>
+
+            <p className="text-base sm:text-lg lg:text-xl text-[#475569] leading-relaxed max-w-2xl mx-auto">
+              Toks Charitable Foundation is a non-profit, Christian organization and ministry
+              dedicated to serving individuals and communities all over Africa. Through faith,
+              compassion, and action, we strive to bring hope, support, and opportunity to those
+              in need.
+            </p>
           </div>
         </section>
 
