@@ -259,10 +259,10 @@ export default function App() {
          <figure className="mt-10 sm:mt-14">
            <div className="overflow-hidden rounded-2xl border border-[#DCD5C9] bg-[#EFEAE1] shadow-xs">
              <img
-               src="/outreach-children.jpg"
-               alt="Children across Africa celebrating with donated toys, soccer balls, and footwear from Toks Charitable Foundation"
-               className="w-full h-auto max-h-[520px] object-cover object-center block"
-             />
+              src="/outreach-children.jpg"
+              alt="Children across Africa celebrating with donated toys, soccer balls, and footwear from Toks Charitable Foundation"
+              className="w-full h-auto max-h-130 object-cover object-center block"
+            />
            </div>
            <figcaption className="mt-3 text-center text-xs sm:text-sm text-[#64748B] italic">
              Bringing joy, essentials, and hope directly into the hands of children and communities across Africa.
