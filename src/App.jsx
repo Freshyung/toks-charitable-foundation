@@ -236,11 +236,11 @@ export default function App() {
           {/* Background Photo + Frosted Slate Overlay */}
           <div aria-hidden="true" className="absolute inset-0">
             <img
-              src="/outreach-children.jpeg"
+              src="/outreach-children.jpg"
               alt=""
-              className="w-full h-full object-cover object-center blur-sm scale-105 opacity-55"
+              className="w-full h-full object-cover object-center scale-105 opacity-65"
             />
-            <div className="absolute inset-0 bg-linear-to-b from-[#182635]/80 via-[#182635]/75 to-[#182635]/85" />
+            <div className="absolute inset-0 bg-linear-to-b from-[#182635]/75 via-[#182635]/65 to-[#182635]/80" />
           </div>
 
           {/* Foreground Hero Content */}
