@@ -232,28 +232,44 @@ export default function App() {
 
       <main className="flex-1">
         {/* Editorial Hero */}
-     <section className="border-b border-[#E3DDD3] bg-[#FAF7F2]">
-       <div className="max-w-6xl mx-auto px-5 sm:px-8 py-14 sm:py-20 lg:py-24">
-         <div className="max-w-3xl mx-auto text-center space-y-6">
-           <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[#F3ECE4] border border-[#DFD4C7] text-[11px] sm:text-xs font-semibold uppercase tracking-[0.14em] text-[#7D4449]">
-             <span className="w-1.5 h-1.5 rounded-full bg-[#9D5C63]" />
-             501(c)(3) Non-Profit Christian Ministry
-           </div>
+     {/* Editorial Hero */}
+        <section className="border-b border-[#E3DDD3] bg-[#FAF7F2]">
+          <div className="max-w-6xl mx-auto px-5 sm:px-8 py-14 sm:py-20 lg:py-24">
+            <div className="max-w-3xl mx-auto text-center space-y-6">
+              <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[#F3ECE4] border border-[#DFD4C7] text-[11px] sm:text-xs font-semibold uppercase tracking-[0.14em] text-[#7D4449]">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#9D5C63]" />
+                501(c)(3) Non-Profit Christian Ministry
+              </div>
 
-           <h1 className="font-serif-editorial text-4xl sm:text-5xl lg:text-[64px] font-semibold tracking-tight text-[#182635] leading-[1.08]">
-             A Ministry. A Mission.{' '}
-             <span className="italic font-normal text-[#9D5C63] block sm:inline">
-               A Difference.
-             </span>
-           </h1>
+              <h1 className="font-serif-editorial text-4xl sm:text-5xl lg:text-[64px] font-semibold tracking-tight text-[#182635] leading-[1.08]">
+                A Ministry. A Mission.{' '}
+                <span className="italic font-normal text-[#9D5C63] block sm:inline">
+                  A Difference.
+                </span>
+              </h1>
 
-           <p className="text-base sm:text-lg lg:text-xl text-[#475569] leading-relaxed">
-             Toks Charitable Foundation is a non-profit, Christian organization and ministry
-             dedicated to serving individuals and communities all over Africa. Through faith,
-             compassion, and action, we strive to bring hope, support, and opportunity to those
-             in need.
-           </p>
-         </div>
+              <p className="text-base sm:text-lg lg:text-xl text-[#475569] leading-relaxed">
+                Toks Charitable Foundation is a non-profit, Christian organization and ministry
+                dedicated to serving individuals and communities all over Africa. Through faith,
+                compassion, and action, we strive to bring hope, support, and opportunity to those
+                in need.
+              </p>
+            </div>
+
+            {/* Wide Editorial Outreach Photo */}
+            <figure className="mt-10 sm:mt-14">
+              <div className="overflow-hidden rounded-2xl border border-[#DCD5C9] bg-[#EFEAE1] shadow-xs">
+                <img
+                  src="/outreach-children.jpg"
+                  className="w-full h-auto max-h-130 object-cover object-center block"
+                />
+              </div>
+              <figcaption className="mt-3 text-center text-xs sm:text-sm text-[#64748B] italic">
+                Bringing joy, essentials, and hope directly into the hands of children and communities across Africa.
+              </figcaption>
+            </figure>
+          </div>
+        </section>
 
          {/* Wide Editorial Outreach Photo */}
          <figure className="mt-10 sm:mt-14">
