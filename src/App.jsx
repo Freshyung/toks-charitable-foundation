@@ -232,7 +232,6 @@ export default function App() {
 
       <main className="flex-1">
         {/* Editorial Hero */}
-     {/* Editorial Hero */}
         <section className="border-b border-[#E3DDD3] bg-[#FAF7F2]">
           <div className="max-w-6xl mx-auto px-5 sm:px-8 py-14 sm:py-20 lg:py-24">
             <div className="max-w-3xl mx-auto text-center space-y-6">
@@ -261,6 +260,7 @@ export default function App() {
               <div className="overflow-hidden rounded-2xl border border-[#DCD5C9] bg-[#EFEAE1] shadow-xs">
                 <img
                   src="/outreach-children.jpg"
+                  alt="Children across Africa celebrating with donated toys, soccer balls, and footwear from Toks Charitable Foundation"
                   className="w-full h-auto max-h-130 object-cover object-center block"
                 />
               </div>
@@ -270,22 +270,6 @@ export default function App() {
             </figure>
           </div>
         </section>
-
-         {/* Wide Editorial Outreach Photo */}
-         <figure className="mt-10 sm:mt-14">
-           <div className="overflow-hidden rounded-2xl border border-[#DCD5C9] bg-[#EFEAE1] shadow-xs">
-             <img
-              src="/outreach-children.jpeg"
-              className="w-full h-auto max-h-130 object-cover object-center block"
-            />
-           </div>
-           <figcaption className="mt-3 text-center text-xs sm:text-sm text-[#64748B] italic">
-             Bringing joy, essentials, and hope directly into the hands of children and communities across Africa.
-           </figcaption>
-         </figure>
-       </div>
-     </section>
-
         {/* Section A: Our Purpose (Editorial Ledger Style) */}
         <section id="mission" className="border-b border-[#E3DDD3] py-16 sm:py-24">
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
