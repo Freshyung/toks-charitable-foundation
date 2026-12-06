@@ -236,11 +236,11 @@ export default function App() {
           {/* Background Photo + Frosted Slate Overlay */}
           <div aria-hidden="true" className="absolute inset-0">
             <img
-              src="/outreach-children.jpg"
+              src="/outreach-children.jpeg"
               alt=""
               className="w-full h-full object-cover object-center blur-sm scale-105 opacity-55"
             />
-            <div className="absolute inset-0 bg-gradient-to-b from-[#182635]/80 via-[#182635]/75 to-[#182635]/85" />
+            <div className="absolute inset-0 bg-linear-to-b from-[#182635]/80 via-[#182635]/75 to-[#182635]/85" />
           </div>
 
           {/* Foreground Hero Content */}
@@ -265,7 +265,7 @@ export default function App() {
             </p>
           </div>
         </section>
-        
+
         {/* Section A: Our Purpose (Editorial Ledger Style) */}
         <section id="mission" className="border-b border-[#E3DDD3] py-16 sm:py-24">
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
