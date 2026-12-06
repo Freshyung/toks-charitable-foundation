@@ -259,8 +259,7 @@ export default function App() {
             <figure className="mt-10 sm:mt-14">
               <div className="overflow-hidden rounded-2xl border border-[#DCD5C9] bg-[#EFEAE1] shadow-xs">
                 <img
-                  src="/outreach-children.jpg"
-                  alt="Children across Africa celebrating with donated toys, soccer balls, and footwear from Toks Charitable Foundation"
+                  src="/outreach-children.jpeg"
                   className="w-full h-auto max-h-130 object-cover object-center block"
                 />
               </div>
