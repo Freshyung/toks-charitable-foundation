@@ -236,7 +236,7 @@ export default function App() {
           {/* Background Photo + Frosted Slate Overlay */}
           <div aria-hidden="true" className="absolute inset-0">
             <img
-              src="/outreach-children.jpg"
+              src="/outreach-children.jpeg"
               alt=""
               className="w-full h-full object-cover object-center scale-105 opacity-65"
             />
