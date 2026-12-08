@@ -263,6 +263,11 @@ export default function App() {
               compassion, and action, we strive to bring hope, support, and opportunity to those in
               need.
             </p>
+            <p className="pt-2 text-xs sm:text-sm font-semibold uppercase tracking-[0.22em] text-[#D8C3A5]">
+                Help <span className="text-[#E6B8B0] mx-2">|</span> Support{' '}
+                <span className="text-[#E6B8B0] mx-2">|</span> Empower{' '}
+                <span className="text-[#E6B8B0] mx-2">|</span> Transform
+              </p>
           </div>
         </section>
 
@@ -593,11 +598,15 @@ export default function App() {
               <p className="font-serif-editorial text-xl sm:text-2xl font-bold text-[#182635]">
                 Toks Charitable Foundation
               </p>
-              <p className="text-xs sm:text-sm text-[#526071] mt-1">
-                A Ministry. A Mission. A Difference. — Dedicated to serving individuals and
-                communities all over Africa.
+              <p className="font-serif-editorial italic text-sm sm:text-base text-[#7D4449] mt-0.5">
+                “Giving Hope… Building a Better Tomorrow”
               </p>
-              <p className="text-xs text-[#64748B] mt-1.5">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#4A6B82] mt-2">
+                Help <span className="text-[#9D5C63] mx-1.5">|</span> Support{' '}
+                <span className="text-[#9D5C63] mx-1.5">|</span> Empower{' '}
+                <span className="text-[#9D5C63] mx-1.5">|</span> Transform
+              </p>
+              <p className="text-xs text-[#64748B] mt-2">
                 Toks Charitable Foundation is a registered 501(c)(3) non-profit organization.
               </p>
             </div>
@@ -618,7 +627,7 @@ export default function App() {
             </a>
           </div>
         </div>
-      </footer>
+      </footer> 
     </div>
   );
 }
